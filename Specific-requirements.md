@@ -1,3 +1,5 @@
+### Functional Requirements Specification (FR)
+
 * **FR01:** AS SOON AS the user submits a text query, THE system SHALL BE ABLE TO generate a text response in less than 5 seconds.
 * **FR02:** IF the user selects the "Campus Map" button, THEN THE system SHALL BE ABLE TO load the map interface in less than 3 seconds.
 * **FR03:** IN CASE the user submits a query containing more than 500 characters, THE system SHALL BE ABLE TO display a "Query too long" error message.
@@ -19,3 +21,20 @@
 * **FR19:** IF a user query matches a predefined restricted keyword, THEN THE system SHALL BE ABLE TO reject the query and show a standard policy warning.
 * **FR20:** AFTER the system generates a response, THE system SHALL BE ABLE TO display a list of 3 related follow-up question suggestions.
 
+### Usability Requirements Specification (UR)
+
+* **UR01:** IF the user initiates a common operation, THEN THE system SHALL BE ABLE TO complete the task execution with a success rate of at least 90% without external assistance.
+* **UR02:** AS SOON AS the user submits a standard AI query, THE system SHALL BE ABLE TO render the system response in less than 3 seconds.
+* **UR03:** AS SOON AS a first-time user accesses the interface, THE system SHALL BE ABLE TO facilitate the completion of core tasks in less than 2 minutes without prior training.
+* **UR04:** IF the user initiates navigation from the home screen, THEN THE system SHALL BE ABLE TO grant access to any main feature within a maximum of 3 interactions.
+* **UR05:** AFTER the user submits a post-interaction feedback form, THE system SHALL BE ABLE TO record the satisfaction score to verify a minimum 85% positive usability threshold.
+* **UR06:** IF the user inputs incorrect data, THEN THE system SHALL BE ABLE TO present a clear recovery action allowing task correction within exactly 1 additional interaction.
+
+### Logical Database Requirements Specification (DR)
+
+* **DR01 (Sources & Governance):** IF an administrator updates a source status to "Deactivated", THEN THE system SHALL BE ABLE TO retain the associated content chunks in the database for a minimum of 12 months for audit purposes.
+* **DR02 (Campus Locations):** IF an administrator assigns an office to a person, THEN THE system SHALL BE ABLE TO validate that the room identifier is unique within its block and floor immediately.
+* **DR03 (Room Availability):** AS SOON AS a new availability slot is submitted for a room, THE system SHALL BE ABLE TO reject the entry if the time range overlaps with any existing slots for that specific room.
+* **DR04 (People Directory):** IF a directory record is created, THEN THE system SHALL BE ABLE TO enforce a unique institutional email format to ensure data integrity.
+* **DR05 (Events & Activities):** AFTER an organizer publishes an on-campus event, THE system SHALL BE ABLE TO verify that the event start time is chronologically before the end time prior to saving.
+* **DR06 (Academic Calendar):** AS SOON AS the notification scheduler triggers, THE system SHALL BE ABLE TO check the notification logs to prevent duplicate messages for the same user and calendar item.

@@ -38,3 +38,12 @@
 * **DR04 (People Directory):** IF a directory record is created, THEN THE system SHALL BE ABLE TO enforce a unique institutional email format to ensure data integrity.
 * **DR05 (Events & Activities):** AFTER an organizer publishes an on-campus event, THE system SHALL BE ABLE TO verify that the event start time is chronologically before the end time prior to saving.
 * **DR06 (Academic Calendar):** AS SOON AS the notification scheduler triggers, THE system SHALL BE ABLE TO check the notification logs to prevent duplicate messages for the same user and calendar item.
+
+## 3.4 Constraints (IAFIT)
+
+- **Stack constraint:** Must follow the selected architecture (Web UI + Node.js backend + RAG/LLM + vector database) to remain feasible within the course scope.  
+- **Official-source constraint:** Answers must be grounded in curated/official university sources to reduce hallucinations and ensure reliability.  
+- **Integration constraint:** “Real-time” features (room availability, calendar notifications, events) depend on stable APIs/data access; otherwise they must be simplified to periodic or static updates.  
+- **Performance constraint:** Responses should be fast for wayfinding and Q&A; requires retrieval optimization, caching, and timeouts for external services (LLM/maps/DB).  
+- **Security & privacy constraint:** Role-based access for admin/internal data; secure handling of logs and any personal data (including optional location) with minimal collection and controlled retention.  
+- **Accessibility constraint:** UI must work for diverse users (students/visitors) with clear language, low cognitive load, and basic accessibility support.  

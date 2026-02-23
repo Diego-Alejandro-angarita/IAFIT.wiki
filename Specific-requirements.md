@@ -1,4 +1,4 @@
-### Functional Requirements Specification (FR)
+## Functional Requirements Specification (FR)
 
 * **FR01:** AS SOON AS the user submits a text query, THE system SHALL BE ABLE TO generate a text response in less than 5 seconds.
 * **FR02:** IF the user selects the "Campus Map" button, THEN THE system SHALL BE ABLE TO load the map interface in less than 3 seconds.
@@ -21,7 +21,7 @@
 * **FR19:** IF a user query matches a predefined restricted keyword, THEN THE system SHALL BE ABLE TO reject the query and show a standard policy warning.
 * **FR20:** AFTER the system generates a response, THE system SHALL BE ABLE TO display a list of 3 related follow-up question suggestions.
 
-### Usability Requirements Specification (UR)
+## Usability Requirements Specification (UR)
 
 * **UR01:** IF the user initiates a common operation, THEN THE system SHALL BE ABLE TO complete the task execution with a success rate of at least 90% without external assistance.
 * **UR02:** AS SOON AS the user submits a standard AI query, THE system SHALL BE ABLE TO render the system response in less than 3 seconds.
@@ -30,7 +30,7 @@
 * **UR05:** AFTER the user submits a post-interaction feedback form, THE system SHALL BE ABLE TO record the satisfaction score to verify a minimum 85% positive usability threshold.
 * **UR06:** IF the user inputs incorrect data, THEN THE system SHALL BE ABLE TO present a clear recovery action allowing task correction within exactly 1 additional interaction.
 
-### Logical Database Requirements Specification (DR)
+## Logical Database Requirements Specification (DR)
 
 * **DR01 (Sources & Governance):** IF an administrator updates a source status to "Deactivated", THEN THE system SHALL BE ABLE TO retain the associated content chunks in the database for a minimum of 12 months for audit purposes.
 * **DR02 (Campus Locations):** IF an administrator assigns an office to a person, THEN THE system SHALL BE ABLE TO validate that the room identifier is unique within its block and floor immediately.

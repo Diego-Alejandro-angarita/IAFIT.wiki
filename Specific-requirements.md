@@ -39,7 +39,7 @@
 * **DR05 (Events & Activities):** AFTER an organizer publishes an on-campus event, THE system SHALL BE ABLE TO verify that the event start time is chronologically before the end time prior to saving.
 * **DR06 (Academic Calendar):** AS SOON AS the notification scheduler triggers, THE system SHALL BE ABLE TO check the notification logs to prevent duplicate messages for the same user and calendar item.
 
-## 3.4 Constraints (IAFIT)
+## Constraints
 
 - **Stack constraint:** Must follow the selected architecture (Web UI + Node.js backend + RAG/LLM + vector database) to remain feasible within the course scope.  
 - **Official-source constraint:** Answers must be grounded in curated/official university sources to reduce hallucinations and ensure reliability.  

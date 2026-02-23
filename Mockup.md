@@ -1,4 +1,5 @@
-https://eafit-my.sharepoint.com/:v:/g/personal/ecastanos_eafit_edu_co/IQB92TQwUK6fQqz5nWmNx1yIAZ-4d4nHwOkiqRzFjRaQ4Es?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=EiRAjx
+## Video
+http://bit.ly/4rAg2kT
 ![1](https://github.com/user-attachments/assets/b25be4e3-b6b4-4f45-9d1e-92c2b8ec94d8)
 ![2](https://github.com/user-attachments/assets/80a4d02b-8200-4b42-a8c3-050ea55a5fe5)
 ![3](https://github.com/user-attachments/assets/73113521-8eef-4f91-b262-ae2f8f4e5a53)

@@ -1,3 +1,3 @@
 # ERD
 
-<img width="4500" height="500" alt="image" src="https://github.com/user-attachments/assets/bb3bc50d-33f3-480f-91b4-07d5e3c30bd8" />
+<img width="1863" height="1207" alt="image" src="https://github.com/user-attachments/assets/12a49b10-ba5a-4e0f-99d0-d5500a0ff039" />

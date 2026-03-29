@@ -36,5 +36,4 @@ El objetivo de esta retrospectiva es el mejoramiento continuo del proceso de des
 ---
 
 ## 3. Anexo Reunión Vía Teams
-
-![Captura de Reunión Teams - Proyecto IAFIT](./image_353750.png)
+<img width="1024"  alt="image" src="https://github.com/user-attachments/assets/16bf20fa-fc66-4c5c-9101-04364ddd9dc7" />

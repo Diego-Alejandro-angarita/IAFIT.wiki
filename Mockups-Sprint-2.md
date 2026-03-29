@@ -5,7 +5,6 @@ This section presents the graphical representation of the user interfaces develo
 
 * **What? (Content Groups):**
   * **Primary Content:** The central conversation thread displaying user queries and the AI's generated responses.
-  * **Secondary Content:** A sidebar containing the history of previous sessions and contextual EAFIT document references.
   * **Input Area:** The text field and submission controls for new prompts.
 
 * **Where? (Information Structure):**

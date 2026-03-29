@@ -3,6 +3,10 @@ This section presents the graphical representation of the user interfaces develo
 ### Main View: Interactive Chat Interface
 <img width="2527" alt="image" src="https://github.com/user-attachments/assets/dc774bae-aa9c-4075-b39c-b5d77153591d" />
 <img width="2529" alt="image" src="https://github.com/user-attachments/assets/e88c9b53-84a8-4522-acfc-21c657bbfe3e" />
+<img width="1600" alt="image" src="https://github.com/user-attachments/assets/19454308-2f27-4ea3-8cf8-b85498bbab6e" />
+<img width="1600" alt="image" src="https://github.com/user-attachments/assets/f2d6ba92-8d33-4150-91eb-093a3988355d" />
+<img width="1600" alt="image" src="https://github.com/user-attachments/assets/fd8ad68d-fce5-4168-92a8-3ffb222bf268" />
+
 
 
 * **What? (Content Groups):**

@@ -1,7 +1,7 @@
 This section presents the graphical representation of the user interfaces developed for Sprint 2. These visual models reflect the structural requirements and illustrate the intended user interactions with the system.
 
 ### Main View: Interactive Chat Interface
-<img width="2529" " alt="image" src="https://github.com/user-attachments/assets/dbf8d16b-4251-452e-addb-22165af2a141" />
+<img width="2527" alt="image" src="https://github.com/user-attachments/assets/dc774bae-aa9c-4075-b39c-b5d77153591d" />
 
 * **What? (Content Groups):**
   * **Primary Content:** The central conversation thread displaying user queries and the AI's generated responses.

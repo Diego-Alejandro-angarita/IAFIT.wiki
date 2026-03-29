@@ -6,15 +6,18 @@ This section presents the graphical representation of the user interfaces develo
 
 
 * **What? (Content Groups):**
-  * **Primary Content:** The central conversation thread displaying user queries and the AI's generated responses.
-  * **Input Area:** The text field and submission controls for new prompts.
+  * **Interactive Map & Details:** A top-level map visualization featuring a dismissible overlay sidebar that displays specific location data (e.g., "Bloque 20 — Edificio de Ciencias", detailing floor levels, accessibility, and infrastructure).
+  * **Quick Access Grid:** A central grid containing categorical shortcut buttons for high-frequency queries ("Campus y Ubicación", "Aulas Disponibles", "Restaurantes", "Eventos", etc.).
+  * **Input Area:** A primary natural language search bar anchored at the bottom, labeled "¿Qué necesitas saber sobre EAFIT?" alongside a prominent "Preguntar" submit button.
+  * **Global Navigation:** A bottom tab bar containing icons for core system routing (Home, Chat, Map, Calendar, Profile).
 
 * **Where? (Information Structure):**
-  * The navigation sidebar is positioned on the left side of the screen, occupying 20% of the viewport width.
-  * The active chat thread occupies the central-right area (80% of the viewport) to maximize reading comfort.
-  * The input field is anchored to the bottom of the central area, remaining visible at all times regardless of vertical scrolling.
+  * The map component occupies the upper portion of the viewport to provide spatial context. 
+  * Location-specific details are rendered as a left-aligned, semi-transparent overlay panel over the map.
+  * The AI assistant interaction zone is structured as a large bottom panel, bringing the category grid and input field closer to the bottom edge to maximize ergonomics and touch accessibility.
 
 * **How? (User Interaction):**
-  * The user inputs a text query in the bottom field and triggers the submission via the `Enter` key or the visual "Send" button.
-  * Upon submission, the UI displays a loading state (e.g., a localized spinner or "Processing query...") while awaiting the backend RAG response.
-  * Users can click on items in the sidebar history to retrieve and render past conversation states.
+  * Users can interact with map pins to dynamically fetch and render building infrastructure data within the left panel.
+  * The quick-access grid allows users to trigger predefined contextual workflows without typing.
+  * For custom inquiries, the user inputs text into the bottom search field and clicks "Preguntar" (or presses Enter) to initiate the RAG backend process and receive an AI-generated response.
+  * Navigation between different application states is handled via the bottom icon bar.

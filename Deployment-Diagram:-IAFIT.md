@@ -16,7 +16,7 @@ This represents the end-user's physical device (laptop, smartphone, or tablet) a
 This is the core infrastructure hosting the business logic. 
 
 * **Execution Environment:** `<<Python Environment (venv)>>`
-    * *Note on Best Practices:* Wrapping the server in a virtual environment (`venv`) or a Docker container is critical. It isolates dependencies (like `fastapi`, `langchain`, or `pinecone-client`) preventing version conflicts across different development machines in your team.
+    * *Note on Best Practices:* Wrapping the server in a virtual environment (`venv`) or a Docker container is critical. It isolates dependencies (like `fastapi`, `langchain`, or `pinecone-client`) preventing version conflicts across different development machines in the team.
 * **Artifact 1: Main API (Python):** The entry point that receives REST HTTP requests from the student's browser. It parses the payload and determines the intent.
 * **Artifact 2: RAG Engine:** The orchestrator that executes the actual workflow. It handles the heavy lifting of communicating with databases and external AI services.
 

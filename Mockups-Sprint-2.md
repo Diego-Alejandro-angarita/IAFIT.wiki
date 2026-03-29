@@ -2,6 +2,8 @@ This section presents the graphical representation of the user interfaces develo
 
 ### Main View: Interactive Chat Interface
 <img width="2527" alt="image" src="https://github.com/user-attachments/assets/dc774bae-aa9c-4075-b39c-b5d77153591d" />
+<img width="2529" alt="image" src="https://github.com/user-attachments/assets/e88c9b53-84a8-4522-acfc-21c657bbfe3e" />
+
 
 * **What? (Content Groups):**
   * **Primary Content:** The central conversation thread displaying user queries and the AI's generated responses.

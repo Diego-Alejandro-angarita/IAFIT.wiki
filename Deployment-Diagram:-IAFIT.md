@@ -9,16 +9,16 @@ This represents the end-user's physical device (laptop, smartphone, or tablet) a
 
 * **Execution Environment:** `<<Web Browser>>`
 * **Artifact:** `Frontend (TypeScript/HTML/SCSS)`
-* **Technical Justification:** The frontend is downloaded and executed entirely on the client side. This offloads UI rendering from your servers, allowing the backend to dedicate its computing power strictly to API routing and RAG orchestration.
+* **Technical Justification:** The frontend is downloaded and executed entirely on the client side. This offloads UI rendering from the servers, allowing the backend to dedicate its computing power strictly to API routing and RAG orchestration.
 * **Communication:** Sends requests to the backend via **HTTP/REST**.
 
 ## 2. Server Node: Backend Server 
 This is the core infrastructure hosting the business logic. 
 
 * **Execution Environment:** `<<Python Environment (venv)>>`
-    * *Note on Best Practices:* Wrapping the server in a virtual environment (`venv`) or a Docker container is critical. It isolates dependencies (like `fastapi`, `langchain`, or `pinecone-client`) preventing version conflicts across different development machines in the team.
+    * *Note on Best Practices:* Wrapping the server in a virtual environment (`venv`) or a Docker container is critical. It isolates dependencies (like `fastapi`, `langchain`, or `pinecone-client`), preventing version conflicts across different development machines.
 * **Artifact 1: Main API (Python):** The entry point that receives REST HTTP requests from the student's browser. It parses the payload and determines the intent.
-* **Artifact 2: RAG Engine:** The orchestrator that executes the actual workflow. It handles the heavy lifting of communicating with databases and external AI services.
+* **Artifact 2: RAG Engine:** The orchestrator that executes the actual workflow. It handles the processing of communicating with databases and external AI services.
 
 ## 3. Storage Node: Data Storage 
 The persistence layer where the university's knowledge base resides.
@@ -28,11 +28,11 @@ The persistence layer where the university's knowledge base resides.
 * **Technical Justification:** A standard relational database (SQL) is insufficient for a RAG architecture because it relies on exact keyword matches. A Vector DB is deployed here to store text as embeddings, enabling the system to perform *semantic similarity searches* (e.g., matching "where can I find block 20" with documents about "campus locations").
 
 ## 4. Cloud Node: External AI Services 
-This represents infrastructure that we do not manage locally.
+This represents infrastructure that is not managed locally and is handled by third-party providers.
 
 * **Execution Environment:** `<<External API>>`
 * **Artifact:** `Language Model (LLM)`
-* **Technical Justification:** Running a high-tier LLM locally requires massive GPU resources. By outsourcing this to a cloud provider (Gemini), you ensure low latency and high-quality generation. 
+* **Technical Justification:** Running a high-tier LLM locally requires significant GPU resources. By outsourcing this processing to a cloud provider (Gemini), the system ensures low latency and high-quality generation. 
 
 ---
 
@@ -44,9 +44,7 @@ Here is the step-by-step physical route a request takes across the network:
 3. **Augmentation & Prompting:** The `RAG Engine` packages the student's original query alongside the retrieved EAFIT documents and sends an outgoing HTTPS request containing the enriched prompt to the `External API`.
 4. **Generation:** The Cloud LLM processes the prompt, generates the response, and sends it back to the `RAG Engine`, which then routes it back to the student's browser.
 
-
 ---
-
 
 > [!WARNING]
 > **Security Consideration**

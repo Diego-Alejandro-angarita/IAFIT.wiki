@@ -30,7 +30,7 @@ The core engine of the system, leveraging **FastAPI** for high performance and n
 ---
 
 ## Data Flow: The Life of a Query
-To visualize the interconnections, the following steps trace a specific request: *"How do I book a study room in Block 19?"*
+To visualize the interconnections, the following steps trace a specific request: *"How do I find Block 20?"*
 
 1. **Frontend:** User types into the `Chat Interface` -> `State Manager` updates the view -> `HTTP Client` sends a POST request.
 2. **Backend:** `API Controller` receives the request -> `RAG Orchestrator` asks the `Embedding Generator` to vectorize the query -> `Vector DB Manager` searches the `Vector Store` for related documents.

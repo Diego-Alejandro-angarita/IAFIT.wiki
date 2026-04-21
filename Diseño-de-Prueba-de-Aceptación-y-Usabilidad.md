@@ -7,4 +7,4 @@ La siguiente página contiene la dirección de enlace del formato que presenta l
 * Tipografía
 * Aplicación
 
-Enlace: https://canva.link/xrsi1glswcgshl9
+**Enlace**: https://canva.link/xrsi1glswcgshl9

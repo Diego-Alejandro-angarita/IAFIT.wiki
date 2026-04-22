@@ -8,3 +8,6 @@ La siguiente página contiene la dirección de enlace del formato que presenta l
 * Aplicación
 
 **Enlace**: https://canva.link/xrsi1glswcgshl9
+
+
+Por lo que respecta a la prueba de aceptación referente a la integración de IA, esta se encontraba lista desde el sprint 2. En el video se presenta respectivamente el funcionamiento: https://eafit-my.sharepoint.com/:v:/g/personal/ecastanos_eafit_edu_co/IQAXGtnxBoVaRaodqiRvOaFnAWU0W3cNqPnr7sThSVO8npQ?e=qnJhpF&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D

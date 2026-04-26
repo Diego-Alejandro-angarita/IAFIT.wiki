@@ -143,11 +143,5 @@ Implementing stricter data validation and completeness checks before release. In
 ### 5.2.3 Stop Doing
 Deploying frontend components without complete navigation loops. The omission of a return path to the main dashboard from the Events view forces users to break their session flow. All future UI components must guarantee explicit routing back to the core navigation tree.
 
-# Annex: Brand Purpose and Meeting Details
-
-* **Misión:** Mejorar la experiencia de los usuarios de la universidad EAFIT dentro del campus.
-* **Visión:** Hacer de la información del campus de la universidad EAFIT accesible para cualquier tipo de usuario.
-* **Valores:** Creatividad, Confianza, Innovación y Compromiso.
-
-### Weekly Meeting via Teams
+# Weekly Meeting via Teams
 <img width="1600" alt="image" src="https://github.com/user-attachments/assets/be485aad-b5aa-4bfb-b1b9-990bad38a7a5" />
